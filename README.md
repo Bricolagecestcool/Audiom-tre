@@ -101,12 +101,9 @@ git init
 git add .
 git commit -m "Initial open source release"
 git branch -M main
-git remote add origin https://github.com/TON-COMPTE/audiometre-bouchons.git
+git remote add origin https://github.com/Bricolagecestcool/audiometre-bouchons.git
 git push -u origin main
 ```
-
-Remplacer `TON-COMPTE` par le nom du compte ou de l'organisation GitHub.
-
 ## Licence
 
 Ce projet est publie sous licence MIT. Voir le fichier `LICENSE`.
