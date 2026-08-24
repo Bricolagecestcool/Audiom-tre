@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local exports and personal measurements
+resultats_audiometre/
+*.xlsx
+*.xls
+*.csv
+
+# Generated binaries and plugin packages
+*.exe
+*.zip
+
+# Dependencies and caches
+node_modules/
+.parcel-cache/
+.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets and local environment
+.env
+.env.*
+*.local
